@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Security &amp; data — Regreports PIMS</title>
+  <meta name="description" content="How Regreports PIMS protects a pretreatment program's data: a separate system per utility, HTTPS, role-based access, audit log, nightly backups." />
+  <link rel="canonical" href="https://regreports.com/security.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Regreports" />
+  <meta property="og:title" content="Security &amp; data — Regreports PIMS" />
+  <meta property="og:description" content="How Regreports PIMS protects a pretreatment program's data: a separate system per utility, HTTPS, role-based access, audit log, nightly backups." />
+  <meta property="og:url" content="https://regreports.com/security.html" />
+  <meta property="og:image" content="https://regreports.com/assets/og-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Regreports PIMS — know where every industrial user stands." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Nav -->
+  <header class="site-header">
+    <div class="wrap nav">
+      <a href="index.html" class="brand">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="currentColor"/><path d="M12 5.6C12 5.6 16.8 10.8 16.8 13.9A4.8 4.8 0 0 1 7.2 13.9C7.2 10.8 12 5.6 12 5.6Z" fill="#fff"/><path d="M10.2 13.7l1.5 1.5 2.6-3.1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Regreports
+      </a>
+      <nav class="nav-links">
+        <a href="index.html#product">Product</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#whats-next">What's next</a>
+        <a href="index.html#about">About</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-signin" href="https://pims.regreports.com">Sign in</a>
+        <a class="btn btn-primary" href="index.html#contact">Request a demo</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid single center">
+      <div>
+        <p class="kicker">Security &amp; data</p>
+        <h1>Your program's records, kept safe and kept yours</h1>
+        <p class="lede">PIMS holds permits, lab results, flow records, signed certifications, and enforcement letters — the record your program answers for. Here is how that record is protected, who can see it, and where it goes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- At a glance -->
+  <section class="section">
+    <div class="wrap">
+      <div class="center">
+        <h2>At a glance</h2>
+      </div>
+      <div class="cards">
+        <div class="card"><h3>A system of your own</h3><p>Each utility gets its own copy of PIMS with its own database. Your data is never stored alongside another utility's.</p></div>
+        <div class="card"><h3>Encrypted in transit</h3><p>Every page and file travels over HTTPS. The database is not reachable from the internet at all.</p></div>
+        <div class="card"><h3>Each person sees their part</h3><p>Industrial users see only their own facility. Staff access follows their role: coordinator, finance, or administrator.</p></div>
+        <div class="card"><h3>Every change on record</h3><p>An audit log records who did what, and when, for every change. Nothing in the app can edit or delete it.</p></div>
+        <div class="card"><h3>Backed up every night</h3><p>A full copy of the database and every stored document is taken nightly, and copied off the server every day.</p></div>
+        <div class="card"><h3>Your data stays yours</h3><p>You own your program's data. We use it only to run PIMS for you, and it is never sold or shared.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Details -->
+  <section class="band">
+    <div class="wrap section">
+      <div class="center">
+        <h2>The details</h2>
+      </div>
+      <div class="prose-grid">
+        <div>
+          <h3>Hosting</h3>
+          <p>PIMS runs on a dedicated server with DigitalOcean, in a data center in the United States. Only the web server is reachable from the internet; the database and stored documents sit behind it. Connections use HTTPS with certificates that renew automatically.</p>
+        </div>
+        <div>
+          <h3>Sign-in and sessions</h3>
+          <p>Passwords are stored only as salted hashes, never in readable form, and must be at least 8 characters. After repeated failed sign-ins, further tries are blocked for a while, and the sign-in page never reveals whether a user name exists. Sessions end after 8 hours idle, and turning off a person's access ends their session at once. Password-reset links work once and expire after an hour.</p>
+        </div>
+        <div>
+          <h3>Who can see what</h3>
+          <p>Access is checked on the server for every request, not just hidden on screen. An industrial user can see and submit for their own facility only. Draft enforcement letters, coordinator notes, and checks that staff run on an industry's paperwork stay with staff until they are released.</p>
+        </div>
+        <div>
+          <h3>Signatures and certification</h3>
+          <p>Submissions are certified under 40 CFR 403.12(l). The signer re-enters their password, and the typed name must match the signature authority on file. A changed submission is signed again, and the earlier certification is kept. Until electronic reporting to the state is approved under CROMERR, the ink-signed DMR remains the record of submission; PIMS prepares it for you.</p>
+        </div>
+        <div>
+          <h3>Audit log</h3>
+          <p>Each change records the person, the time, what changed, and where it came from. That includes sign-ins, submissions, reviews, approvals, corrections, and downloads of a month's records. When a stored file is removed, its name and fingerprint (SHA-256) are kept in the log. Records are normally archived rather than erased, and the few deletions allowed are themselves logged.</p>
+        </div>
+        <div>
+          <h3>Backups and recovery</h3>
+          <p>Every night the server takes a full copy of the database and every stored document. It keeps the last 14 nights. Every day each copy is also copied off the server and checked to be complete. Further copies are kept, encrypted with AES-256, on separate storage. Restoring from a backup follows a written procedure that has been tested.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Where data goes -->
+  <section class="section">
+    <div class="wrap">
+      <div class="center">
+        <h2>Where your data goes</h2>
+        <p class="lede">PIMS uses two outside services. Here is exactly what each one receives.</p>
+      </div>
+      <div class="prose-grid">
+        <div>
+          <h3>Reading documents (Anthropic)</h3>
+          <p>To read a lab report, permit, flow log, or DMR package — typed or scanned, from any lab — PIMS sends that document to Anthropic's Claude service. Anthropic's commercial terms do not let it use the documents to train its models. Nothing it reads is saved until a person has checked it. This can be switched off: lab reports and permits are then read by PIMS&rsquo;s own built-in reader, and the DMR check is not available.</p>
+        </div>
+        <div>
+          <h3>Email notices (Postmark)</h3>
+          <p>Notices such as "your sample was returned" and password-reset links are sent through Postmark, an email delivery service. Every email is logged in PIMS, including ones that were not sent. Email can be turned off entirely.</p>
+        </div>
+        <div>
+          <h3>The help assistant</h3>
+          <p>The in-app "how do I…?" assistant answers questions about using PIMS. It has no access to your program's data: it sees only the question typed into it. The question text is not stored.</p>
+        </div>
+        <div>
+          <h3>The public demo</h3>
+          <p>The demonstration site runs on its own server with fictional companies and data. It never contains a real program's records, and it does not send anything to outside services.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ownership -->
+  <section class="band">
+    <div class="wrap section center">
+      <div>
+        <h2>Your data, your call</h2>
+        <p class="lede">Your program's data belongs to your utility. Reports, month packages, and every stored document can be downloaded at any time. If you ever leave, we will hand over a complete copy of your database and documents, then delete our copies once you confirm you have them.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section-tight">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>Questions from your IT or procurement team?</h2>
+        <p>We're glad to answer a security questionnaire or walk your team through the setup.</p>
+        <div class="btn-row">
+          <a class="btn btn-light" href="mailto:tim@regreports.com?subject=PIMS%20security%20question">Ask a security question</a>
+        </div>
+        <p class="sub">To report a security concern, email <a href="mailto:tim@regreports.com?subject=Security%20concern">tim@regreports.com</a> — we answer within one business day.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <a href="index.html" class="brand">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="currentColor"/><path d="M12 5.6C12 5.6 16.8 10.8 16.8 13.9A4.8 4.8 0 0 1 7.2 13.9C7.2 10.8 12 5.6 12 5.6Z" fill="#fff"/><path d="M10.2 13.7l1.5 1.5 2.6-3.1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Regreports
+      </a>
+      <p>&copy; <span id="year"></span> Regreports. All rights reserved. · <a href="security.html">Security &amp; data</a></p>
+      <a href="index.html">Home</a>
+    </div>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
