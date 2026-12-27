@@ -153,6 +153,17 @@ h3 { font-weight: 700; font-size: 1.08rem; letter-spacing: -0.01em; }
 .todo-go { color: var(--accent); }
 .panel-cap, .mock-cap { margin: 12px 2px 0; font-size: 0.78rem; color: var(--muted); font-style: italic; }
 
+/* Request a demo page */
+.next-steps { list-style: none; margin: 0; padding: 0; }
+.next-steps li { display: grid; grid-template-columns: auto 1fr; gap: 14px; padding: 15px; border-top: 1px solid var(--line); }
+.next-n { width: 28px; height: 28px; border-radius: 50%; background: var(--accent-soft); color: var(--accent-dk); font-weight: 700; font-size: 0.85rem; display: grid; place-items: center; }
+.next-steps strong { display: block; color: var(--ink); font-weight: 600; font-size: 0.97rem; }
+.next-steps div span { display: block; margin-top: 2px; color: var(--muted); font-size: 0.9rem; }
+.contact-line { margin: 20px 0 0; color: var(--muted); font-size: 0.92rem; }
+.copy-btn { margin-left: 6px; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 7px; padding: 5px 11px; font: 600 0.8rem var(--body); cursor: pointer; }
+.copy-btn:hover { border-color: var(--accent); color: var(--accent); }
+.copy-done { margin-left: 8px; color: var(--green); font-weight: 600; font-size: 0.85rem; }
+
 /* mac-style mock frame (flagship section) */
 .mock { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: 0 24px 50px -34px rgba(20,25,37,.55); }
 .mock-bar { display: flex; gap: 7px; padding: 13px 15px; border-bottom: 1px solid var(--line); background: var(--surface-2); }
