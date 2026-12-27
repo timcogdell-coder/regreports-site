@@ -182,6 +182,10 @@ h3 { font-weight: 700; font-size: 1.08rem; letter-spacing: -0.01em; }
 .mini { margin-top: auto; }
 .mini .iu-row:first-child { margin-top: 20px; }
 .mini .iu-row { padding: 11px 0; }
+.walk { margin: 14px 0 0; padding-left: 20px; color: var(--muted); font-size: 0.93rem; }
+.walk li { padding-left: 4px; }
+.walk li + li { margin-top: 10px; }
+.walk li::marker { color: var(--accent); font-weight: 600; }
 .also { margin: 28px auto 0; text-align: center; color: var(--muted); font-size: 0.97rem; }
 .also strong { color: var(--ink); }
 .also .textlink { white-space: nowrap; }
@@ -333,4 +337,6 @@ h3 { font-weight: 700; font-size: 1.08rem; letter-spacing: -0.01em; }
 .story h3 { font-weight: 800; font-size: clamp(1.2rem, 2.2vw, 1.45rem); margin: 0 0 14px; }
 .story p { color: var(--text); font-size: 1.04rem; line-height: 1.65; margin: 0 0 16px; }
 .story .signoff { margin: 28px 0 0; color: var(--muted); line-height: 1.5; }
+.story .textlink { font-size: 1.04rem; }
+.story .signoff + p { margin: 20px 0 0; }
 .story .signoff strong { color: var(--ink); font-family: var(--display); font-weight: 700; font-size: 1.08rem; }
