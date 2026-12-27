@@ -136,6 +136,13 @@ h3 { font-weight: 700; font-size: 1.08rem; letter-spacing: -0.01em; }
 .chip-ok  { color: var(--green); background: var(--green-soft); }
 .chip-snc { color: var(--red);   background: var(--red-soft); }
 .chip-rev { color: var(--amber); background: var(--amber-soft); }
+.panel-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 14px 15px; }
+.panel-title { font-family: var(--display); font-weight: 700; font-size: 1.05rem; color: var(--ink); }
+.panel-stats { display: flex; gap: 6px; }
+.chip-plain { color: var(--muted); background: var(--surface-2); }
+.todo-row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; padding: 12px 15px; border-top: 1px solid var(--line); font-size: 0.94rem; color: var(--ink); }
+.todo-n { min-width: 34px; text-align: center; padding: 2px 9px; border-radius: 999px; background: #c2410c; color: #fff; font-weight: 700; font-size: 0.82rem; }
+.todo-go { color: var(--accent); }
 .panel-cap, .mock-cap { margin: 12px 2px 0; font-size: 0.78rem; color: var(--muted); font-style: italic; }
 
 /* mac-style mock frame (flagship section) */
@@ -159,6 +166,17 @@ h3 { font-weight: 700; font-size: 1.08rem; letter-spacing: -0.01em; }
 @media (max-width: 560px) { .cards { grid-template-columns: 1fr; } }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
 .card p { color: var(--muted); font-size: 0.92rem; margin: 10px 0 0; }
+/* three main benefits (home page), each with a small example */
+.benefits { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 44px; }
+@media (max-width: 860px) { .benefits { grid-template-columns: 1fr; } }
+.benefit { display: flex; flex-direction: column; }
+.benefit h3 { font-size: 1.2rem; line-height: 1.25; }
+.mini { margin-top: auto; }
+.mini .iu-row:first-child { margin-top: 20px; }
+.mini .iu-row { padding: 11px 0; }
+.also { margin: 28px auto 0; text-align: center; color: var(--muted); font-size: 0.97rem; }
+.also strong { color: var(--ink); }
+.also .textlink { white-space: nowrap; }
 .card-accent { border-top: 3px solid var(--accent); }
 .flag { font-family: var(--mono); font-size: 0.68rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; }
 .flag-live { color: var(--accent); }
@@ -206,6 +224,13 @@ h3 { font-weight: 700; font-size: 1.08rem; letter-spacing: -0.01em; }
 /* ── Product screenshots ──────────────────────────────────────────────── */
 .shot { margin: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--surface); box-shadow: 0 26px 54px -34px rgba(20,25,37,.5); }
 .shot img { display: block; width: 100%; height: auto; }
+/* Phones: keep the picture big enough to read and let it scroll sideways. */
+.shot-hint { display: none; }
+@media (max-width: 700px) {
+  .shot-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .shot-scroll img { width: var(--shot-w, 880px); max-width: none; }
+  .shot-hint { display: block; margin: 0; padding: 10px 16px; font-size: 0.82rem; font-weight: 600; color: var(--accent-dk); background: var(--accent-soft); }
+}
 .shot figcaption { padding: 12px 16px; font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--line); background: var(--surface-2); }
 .shots-stack { display: flex; flex-direction: column; gap: 32px; margin: 44px auto 0; max-width: 940px; }
 

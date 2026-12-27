@@ -7,3 +7,6 @@ dist/
 .DS_Store
 *.swp
 .vscode/
+
+# Private notes: never publish
+TODO.md

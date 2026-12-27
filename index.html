@@ -83,12 +83,16 @@
         </div>
       </div>
       <div>
-        <div class="panel" aria-hidden="true">
-          <div class="panel-head"><span>Industrial users</span><span>Reporting year 2026</span></div>
-          <div class="iu-row"><div><div class="iu-name">Lakeside Brewing Co.</div><div class="iu-sub">SCIUAC006 · BOD 310 mg/L</div></div><span class="chip chip-ok">In compliance</span></div>
-          <div class="iu-row"><div><div class="iu-name">Riverbend Foods</div><div class="iu-sub">SCIUAC001 · oil &amp; grease, half 1</div></div><span class="chip chip-snc">SNC</span></div>
-          <div class="iu-row"><div><div class="iu-name">Summit Electroplating</div><div class="iu-sub">SCIUAC004 · sample under review</div></div><span class="chip chip-rev">Review</span></div>
-          <div class="iu-row"><div><div class="iu-name">Apex Circuit Boards</div><div class="iu-sub">SCIUAC002 · categorical 40 CFR 433</div></div><span class="chip chip-ok">In compliance</span></div>
+        <div class="panel" role="img" aria-label="The coordinator's to-do list in PIMS: 7 industrial users, 1 in significant non-compliance; 4 samples to review, 3 enforcement actions to approve, a permit renewal, 2 re-samples and a re-inspection.">
+          <div class="panel-top">
+            <div class="panel-title">Needs your attention</div>
+            <div class="panel-stats"><span class="chip chip-plain">7 industrial users</span><span class="chip chip-snc">1 in SNC</span></div>
+          </div>
+          <div class="todo-row"><span class="todo-n">4</span><span>Samples waiting for review</span><span class="todo-go">→</span></div>
+          <div class="todo-row"><span class="todo-n">3</span><span>Enforcement actions to approve</span><span class="todo-go">→</span></div>
+          <div class="todo-row"><span class="todo-n">1</span><span>Permit renewal drafted, not yet in force</span><span class="todo-go">→</span></div>
+          <div class="todo-row"><span class="todo-n">2</span><span>Re-samples still to do</span><span class="todo-go">→</span></div>
+          <div class="todo-row"><span class="todo-n">1</span><span>Re-inspection still to do</span><span class="todo-go">→</span></div>
         </div>
         <p class="panel-cap">Illustrative view · fictional demo data</p>
       </div>
@@ -108,7 +112,7 @@
         <ul class="ticks">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Automatic violation detection &amp; ERG-driven enforcement letters</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Reads lab reports and permits from any lab, even scans, with no re-keying — AI reads it, a person approves it</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Compliant IU permit numbering &amp; categorical screening</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Permanent, never-reused IU permit numbers &amp; categorical screening</li>
         </ul>
         <div class="btn-row">
           <a class="textlink" href="pims.html">See everything PIMS does <span aria-hidden="true">→</span></a>
@@ -116,8 +120,11 @@
         </div>
       </div>
       <figure class="shot shot-wide">
-        <img src="assets/pims-shot-sample.png?v=2" width="1600" height="841" loading="lazy"
+        <div class="shot-scroll" tabindex="0" role="group" aria-label="PIMS sample review screen" style="--shot-w:880px">
+          <img src="assets/pims-shot-sample.png?v=2" width="1600" height="841" loading="lazy"
              alt="A PIMS sample under review: the signed certification, the lab report, the month's flow report, and each result against its limit — Total Suspended Solids at 747.5 mg/L against a 600 mg/L limit, flagged as an exceedance, with the daily-maximum and monthly-average violations listed." />
+        </div>
+        <p class="shot-hint" aria-hidden="true">Swipe the picture sideways to see all of it →</p>
         <figcaption>A submitted sample checked against its permit limits — violations flagged automatically. Fictional demo data.</figcaption>
       </figure>
     </div>
@@ -130,17 +137,34 @@
         <h2>One platform for the whole program</h2>
         <p class="lede">From the industrial survey to the enforcement letter — every step a pretreatment coordinator owns.</p>
       </div>
-      <div class="cards">
-        <div class="card"><h3>Permits &amp; limits</h3><p>Generate IU permits from the applicable categorical standard, or import a scanned permit and review the parsed limits before they go live.</p></div>
-        <div class="card"><h3>Sampling &amp; lab results</h3><p>Drop in a lab report — any lab&rsquo;s layout, even a scan — and the results fill in, with non-detects, units, and reporting limits handled correctly.</p></div>
-        <div class="card"><h3>Compliance engine</h3><p>Daily-max, monthly-average, and weekly-average limits checked automatically — including the sufficiently-sensitive-method rule.</p></div>
-        <div class="card"><h3>Surcharges</h3><p>Flow-weighted BOD / TSS / color surcharges computed from reviewed flow reports and sample concentrations.</p></div>
-        <div class="card"><h3>Enforcement</h3><p>An ERG decision matrix turns each violation into the right enforcement response, with a draft letter ready for review.</p></div>
-        <div class="card"><h3>Audit &amp; certification</h3><p>Signed certifications (40 CFR 403.12(l)) and a complete audit trail of every change.</p></div>
-        <div class="card"><h3>DMR checks</h3><p>Each signed DMR is checked against the lab reports and the sample results actually submitted, so mismatched values, wrong loadings, and missing parameters are caught.</p></div>
-        <div class="card"><h3>Semi-annual SCDES report</h3><p>The SCDES Pretreatment Performance Report for each half-year, with flows, inspections, violations, enforcement, and SNC filled in from the records.</p></div>
-        <div class="card"><h3>Annual report</h3><p>The 40 CFR 403.12(i) pretreatment annual report assembled from the year's data, with an EPA ICIS export.</p></div>
+      <div class="benefits">
+        <div class="card benefit">
+          <h3>Stop retyping lab reports</h3>
+          <p>Drop in a report from any lab, even a scan. AI reads the results, a person checks them, and each signed DMR is compared with what was submitted.</p>
+          <div class="mini" aria-hidden="true">
+            <div class="iu-row"><div><div class="iu-name">BOD</div><div class="iu-sub">420 mg/L</div></div><span class="chip chip-ok">In permit</span></div>
+            <div class="iu-row"><div><div class="iu-name">Copper</div><div class="iu-sub">&lt; 0.010 mg/L</div></div><span class="chip chip-plain">Non-detect</span></div>
+          </div>
+        </div>
+        <div class="card benefit">
+          <h3>Handle every violation the same way</h3>
+          <p>Results are checked against daily, weekly and monthly limits. Your enforcement response guide picks the response and drafts the letter for you to approve.</p>
+          <div class="mini" aria-hidden="true">
+            <div class="iu-row"><div><div class="iu-name">TSS 747.5 mg/L</div><div class="iu-sub">Daily max 600</div></div><span class="chip chip-snc">Exceedance</span></div>
+            <div class="iu-row"><div><div class="iu-name">Warning letter</div><div class="iu-sub">Drafted for review</div></div><span class="chip chip-rev">To approve</span></div>
+          </div>
+        </div>
+        <div class="card benefit">
+          <h3>Have reports ready when they're due</h3>
+          <p>The semi-annual SCDES report and the 40 CFR 403.12(i) annual report fill in from your records, with an EPA ICIS export.</p>
+          <div class="mini" aria-hidden="true">
+            <div class="iu-row"><div><div class="iu-name">SCDES report</div><div class="iu-sub">July–December</div></div><span class="chip chip-ok">Filled in</span></div>
+            <div class="iu-row"><div><div class="iu-name">Annual report</div><div class="iu-sub">Reporting year 2026</div></div><span class="chip chip-ok">Filled in</span></div>
+          </div>
+        </div>
       </div>
+      <p class="also"><strong>Also included:</strong> permits, surcharges, signed certifications, and an audit trail of every change. <a class="textlink" href="pims.html">See everything PIMS does <span aria-hidden="true">→</span></a></p>
+      <p class="panel-cap center">Examples use fictional demo data</p>
     </div>
   </section>
 
